@@ -1,0 +1,200 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg-color: #ffffff;
+  --text-color: #000000;
+  --input-bg: #EAEAEA3B;
+  --input-text: #000000;
+  --btn-bg: #E5E7EB;
+  --input-border: #C0C0C075;
+  --btn-text: #000000;
+  --btn-google: #000000;
+  --btn-text-google: #ffffff;
+  --btn-arrow-back: #00000085;
+  --btn-check: #363636;
+  --btn-getstarted: #000000;
+  --btn-getstarted-text: #ffffff;
+  --btn-bg-secondary: none;
+  --btn-text-secondary: #ffffff;
+  --accordion-bg: #FAFAFA;
+  --accordion-text: #000000;
+    --btn-inside: #000000;
+  --btn-inside-text: #ffffff;
+  
+}
+
+.dark {
+  --bg-color: #2A2A2A;
+  --text-color: #ffffff;
+  --input-bg: #4F4C4C3B;
+  --input-text: #e5e7eb;
+  --btn-bg: #E5E7EB;
+  --input-border: #C0C0C03D;
+  --btn-text: #000000;
+  --btn-google: #ffffff;
+  --btn-text-google: #000000;
+  --btn-arrow-back: #ACACAC85;
+  --btn-check: #363636;
+  --btn-inside: #000000;
+  --btn-inside-text: #ffffff;
+  --accordion-bg:#373636 ;
+  --accordion-text: #ffffff;
+  --btn-add: #2B2B2B;
+
+  
+}
+
+body {
+  background-color: var(--bg-color);
+  font-family: 'inter';
+  color: var(--text-color);
+ transition: background-color 0.1s ease, color 0.1s ease;
+}
+/* input,
+textarea, */
+/* select {
+  background-color: var(--input-bg);
+  color: var(--input-text);
+  border: 1px solid var(--input-border);
+  transition: all 0.3s ease-in-out;
+} */
+button {
+  background-color: var(--btn-bg);
+  color: var(--btn-text);
+  transition: all 0.3s ease-in-out;
+}
+button.google {
+  background-color: var(--btn-google);
+  color: var(--btn-text-google);
+  transition: all 0.3s ease-in-out;
+}
+button.back {
+  background-color: var(--btn-arrow-back);
+  color: var(--btn-arrow-back);
+  transition: all 0.3s ease-in-out;
+}
+button.checkbox-1{
+  background-color: var(--btn-check);
+  color: var(--btn-check);
+  transition: all 0.3s ease-in-out;
+}
+button.getstarted{
+  background-color: var(--btn-getstarted);
+  color: var(--btn-getstarted-text);
+  transition: all 0.3s ease-in-out;
+}
+button.btn-secondary{
+  background-color: var(--btn-bg-secondary);
+  color: var(--btn-text-secondary);
+  transition: all 0.3s ease-in-out;
+}
+button.inside{
+  background-color: var(--btn-inside);
+  color: var(--btn-inside-tex);
+  transition: all 0.3s ease-in-out;
+}
+button.addnew{
+  background-color: var(--btn-add);
+  color: var(--btn-inside-tex);
+  transition: all 0.3s ease-in-out;
+}
+button.leadCapturebtn{
+  background-color: #4F2E86;
+  border-radius: 100px;
+  color: var(--btn-inside-tex);
+  transition: all 0.3s ease-in-out;
+}
+button.ecommerceBtn{
+  background-color: #000000;
+  border-radius: 100px;
+  color: var(--btn-inside-tex);
+  transition: all 0.3s ease-in-out;
+}
+.card-dark {
+  background-color: #222;
+  border: 1px solid #444;
+  transition: all 0.3s ease;
+}
+
+.card-dark:hover {
+  border-color: #9b5de5;
+}
+
+.card-active {
+  background-color: rgba(155, 93, 229, 0.3);
+  border-color: #9b5de5;
+}
+
+.btn-primary {
+  background-color: #9b5de5;
+  color: white;
+  border-radius: 10px;
+  padding: 10px 20px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+.btn-primary:hover {
+  background-color: #7d3fc7;
+}
+.check-badge {
+  background-color: #9b5de5;
+  border-top-right-radius: 10px;
+  border-bottom-left-radius: 17px;
+  width: 51px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.page-enter {
+  opacity: 0;
+  transform: translateY(4px);
+}
+
+.page-enter-active {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity .25s ease, transform .25s ease;
+} 
+button[data-slot="accordion-trigger"] {
+  all: unset;
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  background: var(--accordion-bg);
+  color: var(--accordion-text);
+  border-radius: 12px;
+  height: 54px;
+  padding: 0 16px;
+  cursor: pointer;
+  width: 100%;
+  transition: border-radius 0.2s ease;
+}
+button[data-slot="accordion-trigger"][data-state="open"] {
+  background-color: #303030;
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+}
+.accordion-content {
+  background: var(--accordion-bg);
+  color: var(--accordion-text);
+}
+/* in your global CSS */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+button.livePreviewBtn {
+  background-color: #2B2B2B;
+  border-radius: 10px;
+  color: var(--btn-inside-tex);
+  transition: all 0.3s ease-in-out;
+}
